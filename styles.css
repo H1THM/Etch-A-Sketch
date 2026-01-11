@@ -1,0 +1,78 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#mainContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+h1 {
+    margin: 0;
+    color: #333;
+    font-size: 3rem;
+    text-shadow: 2px 2px #ddd;
+}
+
+#controlsDiv {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    transition: transform 0.1s;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+#resetBtn { background-color: #e74c3c; } /* Red */
+#changeSizeBtn { background-color: #34495e; } /* Dark Blue/Grey */
+#Red { background-color: #ff4757; }
+#Blue { background-color: #3742fa; }
+#Green { background-color: #2ed573; }
+
+#rainbowBtn {
+    background: linear-gradient(90deg, red, orange, yellow, green, blue, violet);
+    background-size: 200% 200%;
+    animation: rainbow 2s ease infinite;
+}
+
+#gridContainer {
+    background-color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2); 
+    display: flex; 
+    flex-direction: row; 
+    border: 10px solid #333;
+    border-radius: 8px;
+}
+
+.row {
+    display: flex;
+    flex-direction: column;
+}
+
+@keyframes rainbow { 
+    0%{background-position:0% 50%}
+    50%{background-position:100% 50%}
+    100%{background-position:0% 50%}
+}
